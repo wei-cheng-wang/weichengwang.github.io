@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "Home\n      \n      About me\n        In 2025, I joined the School of Data Science at The Chinese University of Hong Kong, Shenzhen as a postdoctoral researcher under the supervision of Zizhuo Wang. Before that, I worked as an algorithm engineer at DiDi in Beijing, starting in 2023.My research connects Operations Management (OM) with Computational Economics (EconCS). I study algorithm analysis and strategic behavior, with a focus onmarket designmechanism designalgorithmic game theoryI am drawn to problems that arise in practice and whose solutions offer new theoretical insights.\n      \n      Education\n        University of WarwickPh.D. in Operational ResearchSupervised by Bo Chen and Xuan Vinh Doan2018–2023Lancaster UniversityMRes in Management ScienceSupervised by Guglielmo Lulli2017–2018Nankai UniversityB.M. in Electronic Business2013–2017\n      \n    Working Papers* Corresponding author[α–β] Authors listed alphabetically\n      An Analysis of Short List for Stable Matching\n      Weicheng Wang, Zizhuo Wang*\n      In preparation\n      December 2026\n      \n      Learning-Augmented AdWords with Unknown Budgets\n      [α–β] Ang Li, Ankang Sun*, Weicheng Wang\n      Under review\n      October 2026\n      \n      A Short List Goes a Long Way: Pareto-Optimal Assignment under Stochastic Arrival and MNL Utilities\n      Weicheng Wang, Ankang Sun, Zizhuo Wang*\n      Major revision at Operations Research (OR)\n      February 2026\n      \n      Guiding Passenger Search: Sequential Choice and Platform Design in Ride-Hailing\n      Weicheng Wang, Zizhuo Wang*\n      Major revison at Manufacturing & Service Operations Management (MSOM)\n      November 2025\n      Journal Articles\n      Equilibria and Efficiency under Random Participation: Stochastic Weighted Congestion Games with Polynomial Costs\n      Weicheng Wang, Xuan Vinh Doan, Bo Chen*\n      Games and Economic Behavior\n      January 2027\n      Conference Proceedings\n      A Short List Goes a Long Way: Pareto-Optimal Assignment under Stochastic Arrival and MNL Utilities\n      Weicheng Wang, Ankang Sun, Zizhuo Wang*\n      22nd Conference on Web and Internet Economics (WINE 2026)\n      2026"
+  },
+  {
+    "objectID": "papers/learning-augmented-adwords.html",
+    "href": "papers/learning-augmented-adwords.html",
+    "title": "Learning-Augmented AdWords with Unknown Budgets",
+    "section": "",
+    "text": "Learning-Augmented AdWords with Unknown Budgets← Research\n          Learning-Augmented AdWords with Unknown Budgets* Corresponding author[α–β] Authors listed alphabetically[α–β] Ang Li, Ankang Sun*, Weicheng Wang\n          Working PapersOctober 2026Under review"
+  },
+  {
+    "objectID": "papers/passenger-search.html",
+    "href": "papers/passenger-search.html",
+    "title": "Guiding Passenger Search: Sequential Choice and Platform Design in Ride-Hailing",
+    "section": "",
+    "text": "Guiding Passenger Search: Sequential Choice and Platform Design in Ride-Hailing← Research\n          Guiding Passenger Search: Sequential Choice and Platform Design in Ride-Hailing* Corresponding author[α–β] Authors listed alphabeticallyWeicheng Wang, Zizhuo Wang*\n          Working PapersNovember 2025Major revison at Manufacturing & Service Operations Management (MSOM)"
+  },
+  {
+    "objectID": "papers/random-participation.html",
+    "href": "papers/random-participation.html",
+    "title": "Equilibria and Efficiency under Random Participation: Stochastic Weighted Congestion Games with Polynomial Costs",
+    "section": "",
+    "text": "Equilibria and Efficiency under Random Participation: Stochastic Weighted Congestion Games with Polynomial Costs← Research\n          Equilibria and Efficiency under Random Participation: Stochastic Weighted Congestion Games with Polynomial Costs* Corresponding author[α–β] Authors listed alphabeticallyWeicheng Wang, Xuan Vinh Doan, Bo Chen*\n          Journal ArticlesJanuary 2027Games and Economic Behavior"
+  },
+  {
+    "objectID": "papers/short-list-ii.html",
+    "href": "papers/short-list-ii.html",
+    "title": "An Analysis of Short List for Stable Matching",
+    "section": "",
+    "text": "An Analysis of Short List for Stable Matching← Research\n          An Analysis of Short List for Stable Matching* Corresponding author[α–β] Authors listed alphabeticallyWeicheng Wang, Zizhuo Wang*\n          Working PapersDecember 2026In preparation"
+  },
+  {
+    "objectID": "papers/short-list.html",
+    "href": "papers/short-list.html",
+    "title": "A Short List Goes a Long Way: Pareto-Optimal Assignment under Stochastic Arrival and MNL Utilities",
+    "section": "",
+    "text": "A Short List Goes a Long Way: Pareto-Optimal Assignment under Stochastic Arrival and MNL Utilities← Research\n          A Short List Goes a Long Way: Pareto-Optimal Assignment under Stochastic Arrival and MNL Utilities* Corresponding author[α–β] Authors listed alphabeticallyWeicheng Wang, Ankang Sun, Zizhuo Wang*\n          Working PapersFebruary 2026Major revision at Operations Research (OR) · PaperConference Proceedings202622nd Conference on Web and Internet Economics (WINE 2026) · Paper"
+  }
+]
